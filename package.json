@@ -1,0 +1,17 @@
+{
+  "name": "enhanced-snake-game",
+  "version": "1.0.0",
+  "description": "An enhanced Snake game with animations and modern UI",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": ["snake", "game", "javascript", "html5", "canvas"],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "your-repo-url"
+  }
+}
